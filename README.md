@@ -14,7 +14,9 @@ Ein MLP und ein CNN von Grund auf in Java implementiert. Aktuell steht eine Demo
 | Optimizers: Gradientenabstieg mit Momentum und Learning Rate Decay | Fertig |
 | Initialisierung: Gleichverteilung, Xavier, HeInit | Fertig |
 | Softmax + cross-entropy | Fertig |
-| Convolutional neural network (CNN) | in Arbeit |
+| CNN Forward Pass | Fertig |
+| CNN Backward Pass | in Arbeit |
+| CNN Lesen und Schreiben in Dateien | in Arbeit |
 | GUI: Ziffern zeichnen | in Arbeit |
 
 ## Demo
